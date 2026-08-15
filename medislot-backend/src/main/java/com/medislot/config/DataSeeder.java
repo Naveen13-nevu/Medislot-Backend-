@@ -36,7 +36,7 @@ public class DataSeeder implements CommandLineRunner {
     @Value("${app.seed.enabled:true}")
     private boolean seedEnabled;
 
-    private static final String DEV_PASSWORD = "Password123";
+    private static final String DEV_PASSWORD = "Naveenkumar@13";
 
     @Override
     public void run(String... args) {
