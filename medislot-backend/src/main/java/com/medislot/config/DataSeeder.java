@@ -13,15 +13,6 @@ import java.time.LocalDate;
 import java.time.LocalTime;
 import java.util.List;
 
-/**
- * Seeds the database with sample data on first startup so the application is immediately
- * usable in development and demo environments. Controlled by app.seed.enabled (default true).
- *
- * Sample accounts (development password: "Password123"):
- *   admin@medislot.com   / Password123  (ADMIN)
- *   doctor@medislot.com  / Password123  (DOCTOR)
- *   patient@medislot.com / Password123  (PATIENT)
- */
 @Slf4j
 @Component
 @RequiredArgsConstructor
